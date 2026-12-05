@@ -26,8 +26,26 @@ Diseño e implementación de una base de datos relacional para un sistema de com
 [Ver proyecto →](BBDD_Marketplace_MySQL)
 
 ---
+### 02. Análisis Estadístico de la Vivienda en España (2020–2026)
 
-### 02. Análisis Socioeconómico y Demográfico
+<sub>ANÁLISIS ESTADÍSTICO · R · VISUALIZACIÓN DE DATOS</sub>
+
+Análisis estadístico de la evolución de la vivienda en España entre 2020 y 2026, realizado con R.
+
+**Archivos y entregables**
+- Proyecto de R (`.Rproj`).
+- Scripts de análisis en R.
+- Informe del análisis.
+
+**HABILIDADES TÉCNICAS**
+
+<img src="https://img.shields.io/badge/R-263B53?style=flat&logo=r&logoColor=white" /> <img src="https://img.shields.io/badge/Análisis_Estadístico-263B53?style=flat" /> <img src="https://img.shields.io/badge/Visualización_de_Datos-263B53?style=flat" />
+
+[Ver proyecto →](Analisis_estadistico_vivienda_2020_2026_R)
+
+---
+
+### 03. Análisis Socioeconómico y Demográfico
 
 <sub>ANÁLISIS DE DATOS · PYTHON · VISUALIZACIÓN</sub>
 
@@ -46,7 +64,7 @@ Análisis de las relaciones entre el Índice de Desarrollo Humano (IDH), el Prod
 
 ---
 
-### 03. Limpieza y Visualización de Datos de Consultoría
+### 04. Limpieza y Visualización de Datos de Consultoría
 
 <sub>INTELIGENCIA DE NEGOCIO · POWER BI · POWER QUERY</sub>
 
