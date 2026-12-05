@@ -62,24 +62,6 @@ Análisis de las relaciones entre el Índice de Desarrollo Humano (IDH), el Prod
 
 [Ver proyecto →](Analisis_Demografico_Python)
 
----
-
-### 04. Limpieza y Visualización de Datos de Consultoría
-
-<sub>INTELIGENCIA DE NEGOCIO · POWER BI · POWER QUERY</sub>
-
-Limpieza y transformación de un conjunto de datos deliberadamente inconsistente de una empresa ficticia de consultoría, convirtiéndolo en una fuente de información estructurada para desarrollar un dashboard interactivo en Power BI.
-
-**Archivos y entregables**
-- `datos_sucios.xlsx` — Archivo original generado mediante IA, con errores intencionados (aproximadamente 1.200 filas).
-- `datos_limpios_dashboard.pbix` — Versión limpia y corregida de los datos, con dashboard interactivo en Power BI.
-
-**HABILIDADES TÉCNICAS**
-
-<img src="https://img.shields.io/badge/Power_BI-263B53?style=flat&logo=powerbi&logoColor=white" /> <img src="https://img.shields.io/badge/Power_Query-263B53?style=flat&logo=microsoft&logoColor=white" /> <img src="https://img.shields.io/badge/Limpieza_de_Datos-263B53?style=flat" /> <img src="https://img.shields.io/badge/Normalización-263B53?style=flat" /> <img src="https://img.shields.io/badge/Dashboards_Interactivos-263B53?style=flat" />
-
-[Ver proyecto →](Consultoria_PowerBI)
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=123B63&height=5" />
